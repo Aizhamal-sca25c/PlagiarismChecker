@@ -1,0 +1,5 @@
+Word similarity: 61.53846153846154%
+N-gram similarity: 36.36363636363637%
+Common phrases: 4
+Overlapping sentences: 1
+Conclusion: High similarity.

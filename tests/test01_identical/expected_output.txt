@@ -1,0 +1,5 @@
+Word similarity: 100%
+N-gram similarity: 100%
+Common phrases: 4
+Overlapping sentences: 2
+Conclusion: High similarity.
