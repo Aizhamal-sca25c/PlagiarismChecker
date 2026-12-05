@@ -1,4 +1,3 @@
-
 import java.util.List;
 import java.util.Map;
 
@@ -21,11 +20,11 @@ public class Main {
         String[] sents1 = PhraseExtractor.extractSentences(file1);
         String[] sents2 = PhraseExtractor.extractSentences(file2);
 
-        // Calculate word similarity
+        // Calculates word similarity
         double similarity =
                 SimilarityCalculator.calculatePercentage(clean1, clean2);
 
-        // Calculate N-gram similarity
+        // Calculates N-gram similarity
         double ngramSimilarity =
                 SimilarityCalculator.calculateNGramSimilarity(file1, file2);
 

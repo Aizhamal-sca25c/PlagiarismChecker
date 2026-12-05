@@ -1,5 +1,11 @@
 # Plagiarism & Text Similarity Checker
 
+**Presentation:** [Add presentation link here]
+
+**Video Demonstration:** [Add video link here]
+
+---
+
 ## 1. Project Overview
 
 **Plagiarism & Text Similarity Checker** is a Java application that compares two text documents and measures how similar they are.
@@ -73,6 +79,7 @@ PlagiarismChecker/
 ```
 
 Each test folder contains:
+
 - `input1.txt`
 - `input2.txt`
 - `expected_output.txt`
@@ -82,6 +89,7 @@ Each test folder contains:
 ### 5.1 Text Cleaning and Normalization
 
 The program:
+
 1. Converts all characters to lowercase.
 2. Removes punctuation and special characters.
 3. Removes extra spaces and normalizes whitespace.
@@ -89,11 +97,13 @@ The program:
 Example:
 
 Input:
+
 ```text
 HELLO WORLD! THIS IS JAVA.
 ```
 
 Output:
+
 ```text
 hello world this is java
 ```
@@ -109,6 +119,7 @@ java is easy to learn
 ```
 
 Tokens:
+
 ```text
 java
 is
@@ -119,9 +130,10 @@ learn
 
 ### 5.3 Stop Word Removal
 
-The application includes a method for removing common English stop words.
+The project includes a separate method for removing common English stop words.
 
 Examples include:
+
 - the
 - is
 - a
@@ -133,6 +145,8 @@ Examples include:
 - of
 - to
 
+This method is implemented as an additional text-processing utility and is not applied to the main similarity calculations.
+
 ### 5.4 N-gram Generation
 
 The program generates 3-word sequences from each sentence.
@@ -140,11 +154,13 @@ The program generates 3-word sequences from each sentence.
 Example:
 
 Input:
+
 ```text
 java is easy to learn
 ```
 
 3-word N-grams:
+
 ```text
 java is easy
 is easy to
@@ -164,6 +180,7 @@ J(A,B) = |A ∩ B| / |A ∪ B| × 100%
 ```
 
 Where:
+
 - A and B are sets of words.
 - Intersection represents common words.
 - Union represents all unique words.
@@ -206,6 +223,7 @@ The test scenarios were manually executed and their results were checked against
 ## 8. How to Run the Project
 
 **Requirements:**
+
 - Java Development Kit (JDK 11 or later).
 - IntelliJ IDEA or another Java IDE.
 
@@ -225,28 +243,30 @@ The test scenarios were manually executed and their results were checked against
 ========== PLAGIARISM REPORT ==========
 
 FIRST DOCUMENT
-Words: 8
+File: text_files/text1.txt
+Words: 3
 
 SECOND DOCUMENT
-Words: 8
+File: text_files/text2.txt
+Words: 3
 
 OVERLAPPING SENTENCES:
-- Java is easy to learn
-- Programming is interesting
 
 COMMON 3-WORD PHRASES:
-- easy to learn
-- is easy to
-- java is easy
-- programming is interesting
+No common phrases found.
+
+COMMON KEYWORDS:
+Keyword              Document 1      Document 2
+is                   1               1
+java                 1               1
 
 SIMILARITY RESULTS:
-Word similarity: 100.0%
-N-gram similarity: 100.0%
-Overlapping sentences: 2
+Word similarity: 50.0%
+N-gram similarity: 0.0%
+Overlapping sentences: 0
 
 CONCLUSION:
-High similarity.
+Moderate similarity.
 
 =======================================
 ```
@@ -272,19 +292,25 @@ High similarity.
 
 ## 11. Project Screenshots
 
-Add screenshots of:
-- Main Java code.
-- Project structure.
-- Sample program execution.
-- Test results.
+### Project Structure
 
-## 12. Presentation and Video
+![Project Structure](Screenshots/project-structure.png)
 
-**Presentation:** [Add presentation link here]
+### Main.java - Main Code
 
-**Video Demonstration:** [Add video link here]
+![Main.java Start](Screenshots/main-code.png)
 
-## 13. GitHub Repository
+![Main.java Processing](Screenshots/main1-code.png)
+
+![Main.java Similarity Report](Screenshots/main2-code.png)
+
+![Main.java Final Results](Screenshots/main3-code.png)
+
+### Console Output
+
+![Console Output](Screenshots/console-output.png)
+
+## 12. GitHub Repository
 
 **Repository:** [Add GitHub repository link here]
 
@@ -293,3 +319,8 @@ Add screenshots of:
 **Project:** Plagiarism & Text Similarity Checker  
 **Language:** Java  
 **Course:** Programming Language - Java
+
+
+
+
+

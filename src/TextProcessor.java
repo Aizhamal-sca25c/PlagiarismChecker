@@ -1,5 +1,4 @@
 
-
 import java.util.*;
 
 public class TextProcessor {
@@ -41,13 +40,11 @@ public class TextProcessor {
         if (text == null || text.trim().isEmpty()) {
             return new String[0];
         }
-
         return text.trim().split("\\s+");
     }
 
     // 6. Create n-grams without crossing sentence boundaries
     public static List<String> createNGrams(String text, int n) {
-
         List<String> ngrams = new ArrayList<>();
 
         if (text == null || text.isEmpty() || n <= 0) {
@@ -59,16 +56,13 @@ public class TextProcessor {
 
         // Process each sentence separately
         for (String sentence : sentences) {
-
             String cleanedSentence = cleanText(sentence);
             String[] words = tokenize(cleanedSentence);
 
             // Create n-grams inside this sentence
             for (int i = 0; i <= words.length - n; i++) {
-
                 String gram = String.join(" ",
                         Arrays.copyOfRange(words, i, i + n));
-
                 ngrams.add(gram);
             }
         }
@@ -78,10 +72,8 @@ public class TextProcessor {
 
     // 7. Remove common stop words
     public static String removeStopWords(String text) {
-
         Set<String> stopWords = new HashSet<>(Arrays.asList(
-                "the", "is", "a", "an", "and",
-                "or", "in", "on", "of", "to"
+                "the", "is", "a", "an", "and", "or", "in", "on", "of", "to"
         ));
 
         String cleanedText = cleanText(text);
